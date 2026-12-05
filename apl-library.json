@@ -1,0 +1,20 @@
+{
+  "name": "x_transformers",
+  "package": "x-transformers",
+  "version": "1.0.0",
+  "title": "مكتبة x_transformers — مكتبة x_transformers للغة APL للغة APL",
+  "description": "مكتبة x_transformers للغة APL. كلمات عربية للغة APL تلف حزمة x_transformers.",
+  "entry": "x_transformers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "x-transformers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "x_transformers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-x_transformers"
+}
